@@ -13,3 +13,26 @@ The platform provides risk assessments, threat explanations, and intelligent sec
 📈 Interactive Dashboard and Command Center
 🔍 Dynamic Threat Reason Generation
 ⚡ Real-Time Cybersecurity Monitoring
+
+
+ ## 🏗️ Tech Stack
+
+### Frontend
+- React.js
+- TypeScript
+- Vite
+- Tailwind CSS
+- Axios
+
+### Backend
+- Spring Boot
+- Java
+- Spring Security
+- JWT Authentication
+- Maven
+
+### Database
+- MySQL
+
+### AI Integration
+- Google Gemini AI
